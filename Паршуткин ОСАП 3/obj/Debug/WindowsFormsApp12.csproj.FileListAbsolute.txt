@@ -1,0 +1,49 @@
+C:\Users\Студент\Desktop\WindowsFormsApp12\obj\Debug\WindowsFormsApp12.csproj.AssemblyReference.cache
+C:\Users\Студент\Desktop\WindowsFormsApp12\obj\Debug\WindowsFormsApp12.csproj.SuggestedBindingRedirects.cache
+C:\Users\Студент\Desktop\WindowsFormsApp12\obj\Debug\WindowsFormsApp12.Form1.resources
+C:\Users\Студент\Desktop\WindowsFormsApp12\obj\Debug\WindowsFormsApp12.Properties.Resources.resources
+C:\Users\Студент\Desktop\WindowsFormsApp12\obj\Debug\WindowsFormsApp12.csproj.GenerateResource.cache
+C:\Users\Студент\Desktop\WindowsFormsApp12\obj\Debug\WindowsFormsApp12.csproj.CoreCompileInputs.cache
+C:\Users\zdoro\Desktop\практ титов 3\bin\Debug\WindowsFormsApp12.exe.config
+C:\Users\zdoro\Desktop\практ титов 3\bin\Debug\WindowsFormsApp12.exe
+C:\Users\zdoro\Desktop\практ титов 3\bin\Debug\WindowsFormsApp12.pdb
+C:\Users\zdoro\Desktop\практ титов 3\obj\Debug\WindowsFormsApp12.csproj.AssemblyReference.cache
+C:\Users\zdoro\Desktop\практ титов 3\obj\Debug\WindowsFormsApp12.Form1.resources
+C:\Users\zdoro\Desktop\практ титов 3\obj\Debug\WindowsFormsApp12.Properties.Resources.resources
+C:\Users\zdoro\Desktop\практ титов 3\obj\Debug\WindowsFormsApp12.csproj.GenerateResource.cache
+C:\Users\zdoro\Desktop\практ титов 3\obj\Debug\WindowsFormsApp12.csproj.CoreCompileInputs.cache
+C:\Users\zdoro\Desktop\практ титов 3\obj\Debug\WindowsFormsApp12.exe
+C:\Users\zdoro\Desktop\практ титов 3\obj\Debug\WindowsFormsApp12.pdb
+C:\Users\zdoro\Desktop\практ титов 3\obj\Debug\WindowsFormsApp12.exe.config
+C:\Users\filip\Desktop\практ титов 3\bin\Debug\WindowsFormsApp12.exe.config
+C:\Users\filip\Desktop\практ титов 3\bin\Debug\WindowsFormsApp12.exe
+C:\Users\filip\Desktop\практ титов 3\bin\Debug\WindowsFormsApp12.pdb
+C:\Users\filip\Desktop\практ титов 3\obj\Debug\WindowsFormsApp12.csproj.AssemblyReference.cache
+C:\Users\filip\Desktop\практ титов 3\obj\Debug\WindowsFormsApp12.Form1.resources
+C:\Users\filip\Desktop\практ титов 3\obj\Debug\WindowsFormsApp12.Properties.Resources.resources
+C:\Users\filip\Desktop\практ титов 3\obj\Debug\WindowsFormsApp12.csproj.GenerateResource.cache
+C:\Users\filip\Desktop\практ титов 3\obj\Debug\WindowsFormsApp12.csproj.CoreCompileInputs.cache
+C:\Users\filip\Desktop\практ титов 3\obj\Debug\WindowsFormsApp12.exe
+C:\Users\filip\Desktop\практ титов 3\obj\Debug\WindowsFormsApp12.pdb
+C:\Users\Jgoop\Desktop\практ титов 3\obj\Debug\WindowsFormsApp12.csproj.AssemblyReference.cache
+C:\Users\Jgoop\Desktop\практ титов 3\obj\Debug\WindowsFormsApp12.exe.config
+C:\Users\Jgoop\Desktop\практ титов 3\obj\Debug\WindowsFormsApp12.Form1.resources
+C:\Users\Jgoop\Desktop\практ титов 3\obj\Debug\WindowsFormsApp12.Properties.Resources.resources
+C:\Users\Jgoop\Desktop\практ титов 3\obj\Debug\WindowsFormsApp12.csproj.GenerateResource.cache
+C:\Users\Jgoop\Desktop\практ титов 3\obj\Debug\WindowsFormsApp12.csproj.CoreCompileInputs.cache
+C:\Users\Jgoop\Desktop\практ титов 3\obj\Debug\WindowsFormsApp12.exe
+C:\Users\Jgoop\Desktop\практ титов 3\obj\Debug\WindowsFormsApp12.pdb
+C:\Users\Jgoop\Desktop\практ титов 3\bin\Debug\WindowsFormsApp12.exe.config
+C:\Users\Jgoop\Desktop\практ титов 3\bin\Debug\WindowsFormsApp12.exe
+C:\Users\Jgoop\Desktop\практ титов 3\bin\Debug\WindowsFormsApp12.pdb
+C:\Users\Maksim\Desktop\Паршуткин ОСАП 3\bin\Debug\WindowsFormsApp12.exe.config
+C:\Users\Maksim\Desktop\Паршуткин ОСАП 3\bin\Debug\WindowsFormsApp12.exe
+C:\Users\Maksim\Desktop\Паршуткин ОСАП 3\bin\Debug\WindowsFormsApp12.pdb
+C:\Users\Maksim\Desktop\Паршуткин ОСАП 3\obj\Debug\WindowsFormsApp12.csproj.AssemblyReference.cache
+C:\Users\Maksim\Desktop\Паршуткин ОСАП 3\obj\Debug\WindowsFormsApp12.exe.config
+C:\Users\Maksim\Desktop\Паршуткин ОСАП 3\obj\Debug\WindowsFormsApp12.Form1.resources
+C:\Users\Maksim\Desktop\Паршуткин ОСАП 3\obj\Debug\WindowsFormsApp12.Properties.Resources.resources
+C:\Users\Maksim\Desktop\Паршуткин ОСАП 3\obj\Debug\WindowsFormsApp12.csproj.GenerateResource.cache
+C:\Users\Maksim\Desktop\Паршуткин ОСАП 3\obj\Debug\WindowsFormsApp12.csproj.CoreCompileInputs.cache
+C:\Users\Maksim\Desktop\Паршуткин ОСАП 3\obj\Debug\WindowsFormsApp12.exe
+C:\Users\Maksim\Desktop\Паршуткин ОСАП 3\obj\Debug\WindowsFormsApp12.pdb

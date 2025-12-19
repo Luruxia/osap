@@ -1,0 +1,21 @@
+C:\Users\zdoro\source\repos\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+C:\Users\zdoro\source\repos\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+C:\Users\zdoro\source\repos\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+C:\Users\zdoro\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+C:\Users\zdoro\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Form1.resources
+C:\Users\zdoro\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+C:\Users\zdoro\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+C:\Users\zdoro\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+C:\Users\zdoro\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+C:\Users\zdoro\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+C:\Users\Jgoop\Desktop\Практ титов 4\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+C:\Users\Jgoop\Desktop\Практ титов 4\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+C:\Users\Jgoop\Desktop\Практ титов 4\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+C:\Users\Jgoop\Desktop\Практ титов 4\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+C:\Users\Jgoop\Desktop\Практ титов 4\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe.config
+C:\Users\Jgoop\Desktop\Практ титов 4\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Form1.resources
+C:\Users\Jgoop\Desktop\Практ титов 4\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+C:\Users\Jgoop\Desktop\Практ титов 4\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+C:\Users\Jgoop\Desktop\Практ титов 4\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+C:\Users\Jgoop\Desktop\Практ титов 4\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+C:\Users\Jgoop\Desktop\Практ титов 4\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb

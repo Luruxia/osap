@@ -1,0 +1,48 @@
+C:\Users\filip\Desktop\WinFormsApp2\bin\Debug\net9.0-windows\WinFormsApp2.exe
+C:\Users\filip\Desktop\WinFormsApp2\bin\Debug\net9.0-windows\WinFormsApp2.deps.json
+C:\Users\filip\Desktop\WinFormsApp2\bin\Debug\net9.0-windows\WinFormsApp2.runtimeconfig.json
+C:\Users\filip\Desktop\WinFormsApp2\bin\Debug\net9.0-windows\WinFormsApp2.dll
+C:\Users\filip\Desktop\WinFormsApp2\bin\Debug\net9.0-windows\WinFormsApp2.pdb
+C:\Users\filip\Desktop\WinFormsApp2\obj\Debug\net9.0-windows\WinFormsApp2.Form1.resources
+C:\Users\filip\Desktop\WinFormsApp2\obj\Debug\net9.0-windows\WinFormsApp2.csproj.GenerateResource.cache
+C:\Users\filip\Desktop\WinFormsApp2\obj\Debug\net9.0-windows\WinFormsApp2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\filip\Desktop\WinFormsApp2\obj\Debug\net9.0-windows\WinFormsApp2.AssemblyInfoInputs.cache
+C:\Users\filip\Desktop\WinFormsApp2\obj\Debug\net9.0-windows\WinFormsApp2.AssemblyInfo.cs
+C:\Users\filip\Desktop\WinFormsApp2\obj\Debug\net9.0-windows\WinFormsApp2.csproj.CoreCompileInputs.cache
+C:\Users\filip\Desktop\WinFormsApp2\obj\Debug\net9.0-windows\WinFormsApp2.dll
+C:\Users\filip\Desktop\WinFormsApp2\obj\Debug\net9.0-windows\refint\WinFormsApp2.dll
+C:\Users\filip\Desktop\WinFormsApp2\obj\Debug\net9.0-windows\WinFormsApp2.pdb
+C:\Users\filip\Desktop\WinFormsApp2\obj\Debug\net9.0-windows\WinFormsApp2.genruntimeconfig.cache
+C:\Users\filip\Desktop\WinFormsApp2\obj\Debug\net9.0-windows\ref\WinFormsApp2.dll
+C:\Users\Jgoop\Desktop\ОСАП №1\bin\Debug\net9.0-windows\WinFormsApp2.exe
+C:\Users\Jgoop\Desktop\ОСАП №1\bin\Debug\net9.0-windows\WinFormsApp2.deps.json
+C:\Users\Jgoop\Desktop\ОСАП №1\bin\Debug\net9.0-windows\WinFormsApp2.runtimeconfig.json
+C:\Users\Jgoop\Desktop\ОСАП №1\bin\Debug\net9.0-windows\WinFormsApp2.dll
+C:\Users\Jgoop\Desktop\ОСАП №1\bin\Debug\net9.0-windows\WinFormsApp2.pdb
+C:\Users\Jgoop\Desktop\ОСАП №1\obj\Debug\net9.0-windows\WinFormsApp2.Form1.resources
+C:\Users\Jgoop\Desktop\ОСАП №1\obj\Debug\net9.0-windows\WinFormsApp2.csproj.GenerateResource.cache
+C:\Users\Jgoop\Desktop\ОСАП №1\obj\Debug\net9.0-windows\WinFormsApp2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jgoop\Desktop\ОСАП №1\obj\Debug\net9.0-windows\WinFormsApp2.AssemblyInfoInputs.cache
+C:\Users\Jgoop\Desktop\ОСАП №1\obj\Debug\net9.0-windows\WinFormsApp2.AssemblyInfo.cs
+C:\Users\Jgoop\Desktop\ОСАП №1\obj\Debug\net9.0-windows\WinFormsApp2.csproj.CoreCompileInputs.cache
+C:\Users\Jgoop\Desktop\ОСАП №1\obj\Debug\net9.0-windows\WinFormsApp2.dll
+C:\Users\Jgoop\Desktop\ОСАП №1\obj\Debug\net9.0-windows\refint\WinFormsApp2.dll
+C:\Users\Jgoop\Desktop\ОСАП №1\obj\Debug\net9.0-windows\WinFormsApp2.pdb
+C:\Users\Jgoop\Desktop\ОСАП №1\obj\Debug\net9.0-windows\WinFormsApp2.genruntimeconfig.cache
+C:\Users\Jgoop\Desktop\ОСАП №1\obj\Debug\net9.0-windows\ref\WinFormsApp2.dll
+C:\Users\Maksim\Desktop\Паршуткин ОСАП 1\bin\Debug\net9.0-windows\WinFormsApp2.exe
+C:\Users\Maksim\Desktop\Паршуткин ОСАП 1\bin\Debug\net9.0-windows\WinFormsApp2.deps.json
+C:\Users\Maksim\Desktop\Паршуткин ОСАП 1\bin\Debug\net9.0-windows\WinFormsApp2.runtimeconfig.json
+C:\Users\Maksim\Desktop\Паршуткин ОСАП 1\bin\Debug\net9.0-windows\WinFormsApp2.dll
+C:\Users\Maksim\Desktop\Паршуткин ОСАП 1\bin\Debug\net9.0-windows\WinFormsApp2.pdb
+C:\Users\Maksim\Desktop\Паршуткин ОСАП 1\obj\Debug\net9.0-windows\WinFormsApp2.Form1.resources
+C:\Users\Maksim\Desktop\Паршуткин ОСАП 1\obj\Debug\net9.0-windows\WinFormsApp2.csproj.GenerateResource.cache
+C:\Users\Maksim\Desktop\Паршуткин ОСАП 1\obj\Debug\net9.0-windows\WinFormsApp2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Maksim\Desktop\Паршуткин ОСАП 1\obj\Debug\net9.0-windows\WinFormsApp2.AssemblyInfoInputs.cache
+C:\Users\Maksim\Desktop\Паршуткин ОСАП 1\obj\Debug\net9.0-windows\WinFormsApp2.AssemblyInfo.cs
+C:\Users\Maksim\Desktop\Паршуткин ОСАП 1\obj\Debug\net9.0-windows\WinFormsApp2.csproj.CoreCompileInputs.cache
+C:\Users\Maksim\Desktop\Паршуткин ОСАП 1\obj\Debug\net9.0-windows\WinFormsApp2.dll
+C:\Users\Maksim\Desktop\Паршуткин ОСАП 1\obj\Debug\net9.0-windows\refint\WinFormsApp2.dll
+C:\Users\Maksim\Desktop\Паршуткин ОСАП 1\obj\Debug\net9.0-windows\WinFormsApp2.pdb
+C:\Users\Maksim\Desktop\Паршуткин ОСАП 1\obj\Debug\net9.0-windows\WinFormsApp2.genruntimeconfig.cache
+C:\Users\Maksim\Desktop\Паршуткин ОСАП 1\obj\Debug\net9.0-windows\ref\WinFormsApp2.dll
